@@ -12,7 +12,9 @@ public class RobotContainer {
     configureBindings();
   }
 
-  private void configureBindings() {}
+  private void configureBindings() {
+    //TODO map COMMANDS to TRIGGERS (where are you gonna find some triggers?)
+  }
 
   public Command getAutonomousCommand() {
     return Commands.print("No autonomous command configured");
